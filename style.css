@@ -1,0 +1,96 @@
+/* Reset básico e fonte */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Container principal (o "card") */
+body > * {
+    max-width: 400px;
+    width: 100%;
+}
+
+/* Estilizando o corpo para parecer um formulário único */
+body {
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Títulos */
+h2 {
+    color: #1a73e8;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+h3 {
+    font-size: 1.1rem;
+    color: #5f6368;
+    margin-top: 15px;
+    border-bottom: 2px solid #e8eaed;
+    padding-bottom: 5px;
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    border: 1px solid #dadce0;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    border-color: #1a73e8;
+    box-shadow: 0 0 0 2px rgba(26, 115, 232, 0.2);
+}
+
+/* Botões */
+button {
+    width: 100%;
+    max-width: 400px;
+    padding: 12px;
+    background-color: #1a73e8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s;
+}
+
+button:hover {
+    background-color: #1557b0;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* Lista de filmes */
+#listarFilmes {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    line-height: 1.6;
+    color: #3c4043;
+    width: 100%;
+    max-width: 400px;
+    min-height: 50px;
+}

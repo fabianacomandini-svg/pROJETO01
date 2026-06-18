@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoCine</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-neutral-950 text-white min-h-screen font-sans">
+
+    <nav class="bg-black border-b border-emerald-900 py-4 shadow-lg">
+        <div class="container mx-auto px-4 text-center md:text-left">
+            <span class="text-emerald-500 text-2xl font-bold tracking-widest uppercase">
+                🍃 EcoCine
+            </span>
+        </div>
+    </nav>
+
+    <div class="container mx-auto px-4 mt-10 max-w-4xl">
+        <h2 class="text-center text-3xl font-extrabold text-emerald-500 mb-8">
+            Catálogo de Filmes
+        </h2>
+
+        <div class="bg-neutral-900 border border-emerald-800 rounded-2xl p-8 mb-8 shadow-2xl">
+            <div class="space-y-4">
+                <input type="text" id="titulo" 
+                    class="w-full bg-neutral-800 border border-neutral-700 text-white rounded-xl p-3 outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 transition-all placeholder-neutral-500" 
+                    placeholder="Título da Obra">
+                
+                <input type="number" id="ano" 
+                    class="w-full bg-neutral-800 border border-neutral-700 text-white rounded-xl p-3 outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 transition-all placeholder-neutral-500" 
+                    placeholder="Ano de Lançamento">
+                
+                <input type="text" id="classificacao" 
+                    class="w-full bg-neutral-800 border border-neutral-700 text-white rounded-xl p-3 outline-none focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 transition-all placeholder-neutral-500" 
+                    placeholder="Classificação">
+
+                <button id="btnCadastrar" 
+                    class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-4 rounded-xl transition-all shadow-[0_0_15px_rgba(16,185,129,0.2)] active:scale-[0.98] uppercase tracking-wider">
+                    Adicionar ao Acervo
+                </button>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+            <div class="bg-neutral-900 border border-emerald-900/50 rounded-2xl p-5 shadow-md">
+                <h5 class="text-emerald-500 font-semibold mb-3">Busca por Categoria</h5>
+                <div class="flex gap-2">
+                    <input type="text" id="filtroClassificacao" 
+                        class="flex-1 bg-neutral-800 border border-neutral-700 rounded-lg px-3 py-2 outline-none focus:border-emerald-500 text-sm">
+                    <button id="btnFiltrarClassificacao" 
+                        class="bg-emerald-700 hover:bg-emerald-600 px-4 py-2 rounded-lg text-sm font-bold transition-all">
+                        Buscar
+                    </button>
+                </div>
+            </div>
+
+            <div class="bg-neutral-900 border border-emerald-900/50 rounded-2xl p-5 shadow-md">
+                <h5 class="text-emerald-500 font-semibold mb-3">Busca por Ano</h5>
+                <div class="flex gap-2">
+                    <input type="number" id="filtroAno" 
+                        class="flex-1 bg-neutral-800 border border-neutral-700 rounded-lg px-3 py-2 outline-none focus:border-emerald-500 text-sm">
+                    <button id="btnFiltrarAno" 
+                        class="bg-emerald-700 hover:bg-emerald-600 px-4 py-2 rounded-lg text-sm font-bold transition-all">
+                        Buscar
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="bg-neutral-900 border border-emerald-800 rounded-2xl p-6 shadow-2xl mb-10">
+            <h5 class="text-emerald-400 font-bold text-lg mb-4 flex items-center border-b border-emerald-900/50 pb-2">
+                <span class="mr-2"></span> Filme Cadastrado
+            </h5>
+            <div id="listarFilmes" class="text-neutral-300">
+                <p class="py-2 italic text-neutral-600">Aguardando novos registros...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="cadastro.js"></script>
+</body>
+</html>
